@@ -147,5 +147,7 @@ Advanced-Data-Visualisation-Analysis-on-Namma-Yatri-Data
 
 **Data Analyst | Power BI | SQL | Python | Excel**
 
-- **LinkedIn:** https://www.linkedin.com/in/btwitskartiksinghdatanalyst/
-- **GitHub:** https://github.com/T3MP35TT
+LinkedIn: *[Kartikey_Singh](https://www.linkedin.com/in/btwitskartiksinghdatanalyst/)*
+
+GitHub: *[Kartikey_Singh](https://github.com/T3MP35TT)*
+
