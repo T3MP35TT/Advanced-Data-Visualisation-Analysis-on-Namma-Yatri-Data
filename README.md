@@ -105,18 +105,18 @@ This repository contains:
 ## Repository Structure
 
 ```
+## Repository Contents
+
+
 Advanced-Data-Visualisation-Analysis-on-Namma-Yatri-Data
 │
-├── Dataset/
-├── Dashboard/
-│   └── Namma_Yatri.pbix
-├── Presentations/
-│   ├── Technical Presentation.pptx
-│   ├── Business Presentation.pptx
-│   └── Dashboard Walkthrough.mp4
-├── Images/
-├── Documentation/
+├── ADV_Namma_Yatri_Dashboard_Export_Kartikey.pdf
+├── ADV_Namma_Yatri_Presentation_1.pptx      # Technical Presentation
+├── ADV_Namma_Yatri_Presentation_2.pptx      # Business Presentation
+├── ADV_Namma_Yatri_Report_Document_Kartikey.pdf
+├── nammayatri.xlsx                          # Source Dataset
 └── README.md
+
 ```
 
 ---
