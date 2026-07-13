@@ -154,4 +154,4 @@ Data Analyst | Power BI | SQL | Python | Excel
 
 LinkedIn: *Add your LinkedIn URL*
 
-GitHub: *Add your GitHub URL*
+GitHub: *[Add your GitHub URL](https://github.com/T3MP35TT)*
